@@ -6,8 +6,8 @@ System Center Enterprise Dashboards is a proactive service delivered by Microsof
 ## Key Features and Benefits
 System Center Enterprise Dashboards provides the following features and
 benefits:
-1- Central repository for critical KPIs related to your IT infrastructure
-2- Extensible platform with easy integration with data sources that stores your IT information and metrics.
-3- Glance views for your IT/Business Services and Workloads.
-4-Rich, responsive visuals to reflect insights of your data center
-5- Access from anywhere, anytime, any platform. Wide range browser support with HTML5 and mobile app viewer on (iOS, Android).
+1. Central repository for critical KPIs related to your IT infrastructure
+2. Extensible platform with easy integration with data sources that stores your IT information and metrics.
+3. Glance views for your IT/Business Services and Workloads.
+4. Rich, responsive visuals to reflect insights of your data center
+5. Access from anywhere, anytime, any platform. Wide range browser support with HTML5 and mobile app viewer on (iOS, Android).
