@@ -1,9 +1,9 @@
-#What is System Center Enterprise Dashboards
+## What is System Center Enterprise Dashboards
 System Center Enterprise Dashboards is a proactive service delivered by Microsoft accredited engineers to enable customers to visualize different key metrics of IT and Business services using Power BI Report Server capabilities and utilizing the data collected by Microsoft System Center solutions such as System Center Operations Manager, System Center Service Manager, System Center Virtual Machine Manager, Audit Collection Service (ACS) and other custom data sources.
 
 ![image.png](/.attachments/image-685a81a4-10ab-41f2-83a9-5af030d15cf1.png)
 
-#Key Features and Benefits
+## Key Features and Benefits
 System Center Enterprise Dashboards provides the following features and
 benefits:
 1- Central repository for critical KPIs related to your IT infrastructure
