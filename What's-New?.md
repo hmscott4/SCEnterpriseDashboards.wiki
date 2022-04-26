@@ -32,10 +32,11 @@ This article provides lists of new/updated features for System Center Enterprise
 
 # March 2020
 ## New Dashboards
-1- PKI Health Dashboard
-2- Operations Manager Health Dashboard
-3- CITRIX XenApp Dashboard
+1. PKI Health Dashboard
+2. Operations Manager Health Dashboard
+3. CITRIX XenApp Dashboard
+
 ## System Center Enterprise Dashboards Website
 Now we have Enterprise dashboard website which can be used to browse all dashboards in one place. many features added to the website a below:
-1- Centralized view for all dashboards
-2- Full Screen Mode. can be used to rotate automatically among dashboards every fixed number of minutes. Useful for fixed screens in NOC/IT/Business
+1. Centralized view for all dashboards
+2. Full Screen Mode. Can be used to rotate automatically among dashboards every fixed number of minutes. Useful for fixed screens in NOC/IT/Business
